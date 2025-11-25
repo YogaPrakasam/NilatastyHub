@@ -1,0 +1,137 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* Tailwind Directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Base Styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    background: linear-gradient(135deg, #f9fafb 0%, #eff6ff 100%);
+    color: #1f2937;
+    font-family: 'Poppins', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    color: #1e3a8a;
+    letter-spacing: -0.025em;
+    line-height: 1.2;
+  }
+  
+  h1 { 
+    font-size: 2.25rem; /* 36px */
+    line-height: 2.5rem; /* 40px */
+  }
+  
+  @media (min-width: 768px) {
+    h1 {
+      font-size: 3rem; /* 48px */
+      line-height: 1;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    h1 {
+      font-size: 3.75rem; /* 60px */
+      line-height: 1;
+    }
+  }
+  
+  h2 { 
+    font-size: 1.875rem; /* 30px */
+    line-height: 2.25rem; /* 36px */
+  }
+  
+  @media (min-width: 768px) {
+    h2 {
+      font-size: 2.25rem; /* 36px */
+      line-height: 2.5rem; /* 40px */
+    }
+  }
+  
+  h3 { 
+    font-size: 1.5rem; /* 24px */
+    line-height: 2rem; /* 32px */
+  }
+  
+  @media (min-width: 768px) {
+    h3 {
+      font-size: 1.875rem; /* 30px */
+      line-height: 2.25rem; /* 36px */
+    }
+  }
+  
+  h4 { 
+    font-size: 1.25rem; /* 20px */
+    line-height: 1.75rem; /* 28px */
+  }
+  
+  @media (min-width: 768px) {
+    h4 {
+      font-size: 1.5rem; /* 24px */
+      line-height: 2rem; /* 32px */
+    }
+  }
+  
+  p {
+    color: #374151;
+    line-height: 1.75;
+  }
+}
+
+/* Custom Components */
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-full font-medium transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-offset-2;
+  }
+
+  .btn-primary {
+    @apply bg-navy-700 text-white hover:bg-navy-800 focus:ring-navy-500 shadow-lg shadow-navy-500/20;
+  }
+
+  .btn-secondary {
+    @apply bg-gold-500 text-navy-900 hover:bg-gold-600 focus:ring-gold-400 shadow-lg shadow-gold-500/20;
+  }
+
+  .btn-outline {
+    @apply border-2 border-navy-700 text-navy-700 hover:bg-navy-50 focus:ring-navy-500;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl shadow-lg overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1 border border-gray-100;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+
+  .container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .gradient-text {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-gold-500 to-gold-700;
+  }
+
+  .hero-gradient {
+    @apply bg-gradient-to-br from-navy-900 to-navy-700 text-white;
+  }
+
+  .nav-link {
+    @apply px-4 py-2 rounded-lg transition-all duration-200 hover:bg-navy-800/20 hover:text-gold-400;
+  }
+
+  .active-nav-link {
+    @apply text-gold-400 bg-navy-800/30;
+  }
+}
